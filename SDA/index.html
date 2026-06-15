@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orçamento de Projeto</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Calculadora de Orçamento</h1>
+
+        <input type="text" id="nome" placeholder="Nome da tarefa">
+
+        <input type="number" id="horas" placeholder="Horas necessárias">
+
+        <input type="number" id="valorHora" placeholder="Valor por hora">
+
+        <input type="number" id="desconto" placeholder="Desconto (%)">
+
+<select id="urgencia">
+    <option value="0">Sem urgência</option>
+    <option value="20">Com urgência (+20%)</option>
+    <option value="50">Muita urgência (+50%)</option>
+</select>
+
+        <button onclick="adicionarTarefa()">
+            Adicionar Tarefa
+        </button>
+
+        <h2>Tarefas</h2>
+
+        <div id="listaTarefas"></div>
+
+        <h2 id="total">
+            Total: R$ 0,00
+        </h2>
+
+        <button onclick="resetar()">
+            Resetar
+        </button>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
